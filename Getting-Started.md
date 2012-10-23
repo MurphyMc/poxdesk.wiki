@@ -12,12 +12,14 @@ Here's a quick getting started:
     cd poxdesk
     ./generate.py
     cd ../../..
-    ./pox.py samples.pretty_log web messenger messenger.log_service messenger.ajax_transport openflow.of_service poxdesk openflow.discovery poxdesk.tinytopo poxdesk.terminal
+    ./pox.py samples.pretty_log web messenger messenger.log_service messenger.ajax_transport openflow.of_service poxdesk
+
+Those instructions should work for Windows too if you change some of the forward slashes to backslashes and run the Python programs like `python generate.py` instead of `./generate.py`.
 
 Now you should be able to open a connection to POX's webserver to run POXDesk.  Assuming you're running POX on your local machine, this should be http://127.0.0.1:8000/poxdesk .
 
 Note: I actually don't remember if you need to download qooxdoo unless you're planning to do development on POXDesk.  I think maybe you don't?
 
-Note: You might also want to run `openflow.discovery` and `poxdesk.tinytopo` to get the topology viewer working.
+Note: You might also want to run `openflow.discovery` and `poxdesk.tinytopo` to get the topology viewer working.  You might want to run `poxdesk.terminal` to get the terminal working (won't work in Windows).
 
 Note: If you want to use POXDesk's learning switches (L2LS), you should *not* run a controller-side forwarding component (e.g., `forwarding.l2_learning`).
