@@ -6,11 +6,13 @@ Here's a quick getting started:
     cd ext
     git clone https://github.com/MurphyMc/poxdesk
     cd poxdesk
-    wget http://downloads.sourceforge.net/qooxdoo/qooxdoo-2.0.1-sdk.zip
-    unzip qooxdoo-2.0.1-sdk.zip
-    mv qooxdoo-2.0.1-sdk qx
-    cd ../..
-    ./pox.py samples.pretty_log web messenger messenger.log_service messenger.ajax_transport openflow.of_service openflow.webservice poxdesk
+    wget http://downloads.sourceforge.net/qooxdoo/qooxdoo-2.0.2-sdk.zip
+    unzip qooxdoo-2.0.2-sdk.zip
+    mv qooxdoo-2.0.2-sdk qx
+    cd poxdesk
+    ./generate.py
+    cd ../../..
+    ./pox.py samples.pretty_log web messenger messenger.log_service messenger.ajax_transport openflow.of_service poxdesk openflow.discovery poxdesk.tinytopo poxdesk.terminal
 
 Now you should be able to open a connection to POX's webserver to run POXDesk.  Assuming you're running POX on your local machine, this should be http://127.0.0.1:8000/poxdesk .
 
