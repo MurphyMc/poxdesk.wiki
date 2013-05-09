@@ -18,7 +18,7 @@ Those instructions should work for Windows too if you change some of the forward
 
 Now you should be able to open a connection to POX's webserver to run POXDesk.  Assuming you're running POX on your local machine, this should be http://127.0.0.1:8000/poxdesk .
 
-Note: I actually don't remember if you need to download qooxdoo unless you're planning to do development on POXDesk.  I think maybe you don't?
+Note: I actually don't remember if you need to download qooxdoo unless you're planning to do development on POXDesk.  I think maybe you don't?  You also may not need to run generate.py.
 
 Note: You might also want to run `openflow.discovery` and `poxdesk.tinytopo` to get the topology viewer working.  You might want to run `poxdesk.terminal` to get the terminal working (won't work in Windows).
 
