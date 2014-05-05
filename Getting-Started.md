@@ -14,6 +14,8 @@ Here's a quick getting started:
     cd ../../..
     ./pox.py samples.pretty_log web messenger messenger.log_service messenger.ajax_transport openflow.of_service poxdesk
 
+(A quick test in May 2014 shows that the above works with the current POX dart and Qooxdoo 3.5 as well.)
+
 Those instructions should work for Windows too if you change some of the forward slashes to backslashes and run the Python programs like `python generate.py` instead of `./generate.py`.
 
 Now you should be able to open a connection to POX's webserver to run POXDesk.  Assuming you're running POX on your local machine, this should be http://127.0.0.1:8000/poxdesk .
