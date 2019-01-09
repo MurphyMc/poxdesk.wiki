@@ -18,7 +18,7 @@ Here's a quick getting started:
 
 Those instructions should work for Windows too if you change some of the forward slashes to backslashes and run the Python programs like `python generate.py` instead of `./generate.py`.
 
-Now you should be able to open a connection to POX's webserver to run POXDesk.  Assuming you're running POX on your local machine, this should be http://127.0.0.1:8000/poxdesk .
+Now you should be able to open a connection to POX's webserver to run POXDesk.  Assuming you're running POX on your local machine, this should be http://127.0.0.1:8000/poxdesk/source/ .
 
 Note: I actually don't remember if you need to download qooxdoo unless you're planning to do development on POXDesk.  I think maybe you don't?  You also may not need to run generate.py.
 
